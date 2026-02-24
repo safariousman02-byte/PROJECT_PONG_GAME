@@ -2,9 +2,9 @@
 
 int main() {
 
-        Game safarigame;
+        Game game;
 
-        safarigame.Run();
+        game.Run();
 
     return 0;
 }
