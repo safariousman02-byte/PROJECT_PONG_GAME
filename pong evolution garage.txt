@@ -1,0 +1,10 @@
+================= THE SAFARI GARAGE ==================
+ CURRENT SKIN: [NEON_PULSE] | BALANCE: 500 COINS
+------------------------------------------------------
+ [X] Classic Grey      [ ] Magma Glow (1000c)
+ [ ] Ghost Frame       [ ] Gold Master (LOCKED)
+------------------------------------------------------
+   [ SPIN THE LOTTERY! ] Cost: 50 Coins
+   Possible: +XP, Rare Skins, 2x Multiplier
+------------------------------------------------------
+ [ BACK TO MENU ]

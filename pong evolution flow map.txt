@@ -1,0 +1,48 @@
+[ SYSTEM BOOT ]
+       |
+       v
++------------------+      (Checks player_data.dat for XP, Skins)
+| LOADING / SAVES  |-----> (Connects to Safari Cloud / Social API)
++------------------+
+       |
+       v
++------------------+
+|   SPLASH LOGO    |      (SAFARI STUDIOS 2026 - Animation)
++------------------+
+       |
+       v
++------------------+ <---------------------------------------+
+|    MAIN MENU     |                                         |
++------------------+                                         |
+| [1] BATTLE       |-----> [ Choose Mode: 1v1, 1vCPU, 2vCPU ]|
+| [2] PRACTICE     |-----> [ Infinite Wall / Ghost Guide ]   |
+| [3] GARAGE/SHOP  |-----> [ Lottery / Skin Swap / Buy ]     |
+| [4] SOCIALS/ACC  |-----> [ Profile / Discord / Contact ]   |
+| [5] OPTIONS/TUT  |-----> [ Controls / Time Settings ]      |
+| [6] EXIT         |-----> [ Final Save & Shutdown ]         |
++------------------+                                         |
+       |                                                     |
+       v                                                     |
++------------------+ <-----------------------+               |
+|   SERVE STATE    |                         |               |
++------------------+                         |               |
+| Wait for Launch  |                         |               |
++---------+--------+                         |               |
+       |                                     |               |
+       v                                     |               |
++------------------+      [ PAUSE MENU ]     |               |
+|  PLAYING STATE   | <------------------->   |               |
++------------------+      (Score/Time/Exit)  |               |
+| * Time Logic     |                         |               |
+| * Powerup Slot   |                         |               |
+| * BG Intensity   |                         |               |
++---------+--------+                         |               |
+       |                                     |               |
+       +-----> [ GOAL SCORED / XP GAIN ] ----+               |
+       |                                                     |
+       v (Time Out or Point Limit)                           |
++------------------+                                         |
+|  GAMEOVER STATE  |-----> (Final Score + Level Up Screen)   |
++------------------+                                         |
+| [REMATCH] [MENU] |                                         |
++------------------+-----------------------------------------+
